@@ -388,6 +388,11 @@ section {
     line-height: 1.7;
 }
 
+/* Mobile-only line; the hero cards are hidden on phones */
+.hero-principal-mobile {
+    display: none;
+}
+
 .value-props {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -1915,6 +1920,17 @@ footer {
         gap: var(--space-sm);
         margin-bottom: var(--space-sm);
         text-align: center;
+    }
+    
+    .hero-principal-mobile {
+        display: block;
+        /* Sits inside the existing gap so the buttons stay on screen */
+        margin: -32px 0 -44px;
+        text-align: center;
+        font-size: 14px;
+        line-height: 1.4;
+        font-weight: 600;
+        color: var(--white);
     }
     
     /* Value Props - Hidden on Mobile */
