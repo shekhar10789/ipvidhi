@@ -2112,6 +2112,133 @@ footer {
 }
 
 /* ========================================
+   MOBILE REFINEMENTS (phones only)
+   ======================================== */
+
+@media (max-width: 768px) {
+    /* Menu panel starts below the header */
+    .nav-links {
+        top: 78px;
+        height: calc(100vh - 78px);
+    }
+    
+    /* Client logos: two per row */
+    .client-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+    }
+    
+    .client-logo {
+        padding: var(--space-sm) 12px;
+        gap: 12px;
+        min-width: 0;
+    }
+    
+    .client-name {
+        text-align: center;
+    }
+    
+    /* Tighter section headers and cards */
+    .section-header {
+        margin-bottom: var(--space-lg);
+    }
+    
+    .patent-types {
+        gap: var(--space-md);
+        margin-bottom: var(--space-lg);
+    }
+    
+    .services-grid,
+    .pie-cards,
+    .spark-deliverables,
+    .results-grid,
+    .founders-grid,
+    .contact-grid {
+        gap: var(--space-sm);
+    }
+    
+    .patent-type,
+    .service-card,
+    .pie-card,
+    .founder-card,
+    .deliverable-item {
+        padding: var(--space-md);
+    }
+    
+    .pie-cards,
+    .spark-deliverables,
+    .contact-grid {
+        margin-bottom: var(--space-lg);
+    }
+    
+    .pie-cta-box,
+    .contact-cta-box {
+        padding: var(--space-xl) var(--space-md);
+    }
+    
+    .founder-info {
+        margin-bottom: var(--space-md);
+        padding-bottom: var(--space-md);
+    }
+    
+    .founder-details {
+        gap: var(--space-md);
+    }
+    
+    /* IP Spark: text lines up beside the icon */
+    .deliverable-item {
+        gap: var(--space-sm);
+    }
+    
+    .deliverable-content,
+    .deliverable-content h4,
+    .deliverable-content p {
+        text-align: left;
+    }
+    
+    .spark-results {
+        padding: var(--space-lg) var(--space-sm);
+    }
+    
+    .spark-results h3 {
+        margin-bottom: var(--space-md);
+    }
+    
+    .result-card {
+        padding: var(--space-md);
+    }
+    
+    .spark-closing {
+        margin: var(--space-lg) auto;
+        padding: var(--space-md);
+    }
+    
+    /* Timeline: closer steps, readable labels */
+    .process-horizontal {
+        margin-bottom: var(--space-md);
+        padding: 0;
+    }
+    
+    .process-steps-horizontal {
+        gap: var(--space-lg);
+    }
+    
+    .process-step-h {
+        flex: none;
+        margin-bottom: 0;
+    }
+    
+    .step-marker-h {
+        margin-bottom: 12px;
+    }
+    
+    .step-duration-h {
+        font-size: 14px;
+        color: var(--white);
+    }
+}
+
+/* ========================================
    ACCESSIBILITY
    ======================================== */
 
