@@ -2100,10 +2100,63 @@ footer {
    ======================================== */
 
 @media (max-width: 768px) {
+    /* Header: 68px tall, logo centred, icon lined up with the page edge */
+    .nav-container {
+        padding: 12px var(--space-sm);
+    }
+    
+    .nav-logo .logo-img {
+        display: block;
+        height: 44px;
+    }
+    
+    .nav-toggle {
+        margin-right: calc(-1 * var(--space-xs));
+    }
+    
+    .hamburger::before,
+    .hamburger::after {
+        left: 0;
+    }
+    
     /* Menu panel starts below the header */
     .nav-links {
-        top: 78px;
-        height: calc(100vh - 78px);
+        top: 68px;
+        height: calc(100vh - 68px);
+        height: calc(100dvh - 68px);
+    }
+    
+    /* Hero: fits the visible screen. svh leaves out the browser's own bars */
+    #hero {
+        margin-top: 68px;
+        min-height: 560px;
+        min-height: min(calc(100svh - 68px), 580px);
+        padding: var(--space-lg) 0;
+    }
+    
+    .hero-content {
+        gap: 40px;
+    }
+    
+    .hero-top {
+        flex: none;
+        gap: 28px;
+        margin-bottom: 0;
+    }
+    
+    #hero h1 {
+        font-size: clamp(32px, 10.4vw, 42px);
+        line-height: 1.2;
+    }
+    
+    .hero-description {
+        font-size: 17px;
+        line-height: 1.6;
+    }
+    
+    .hero-cta {
+        margin: 0;
+        gap: 12px;
     }
     
     /* Client logos: two per row */
